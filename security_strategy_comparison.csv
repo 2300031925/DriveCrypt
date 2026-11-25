@@ -1,0 +1,4 @@
+Strategy,Messages,Elapsed_seconds,Throughput_msg_sec,Latency_ms,Switches,Integrity
+Fixed AES,50,0.005959,8390.39,0.1192,0,PASSED
+Weighted only,50,0.007904,6325.67,0.1581,0,PASSED
+Weighted + dynamic switching,50,0.005894,8483.78,0.1179,22,PASSED

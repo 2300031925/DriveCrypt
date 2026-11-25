@@ -1,0 +1,9 @@
+Vehicles,Mode,Messages,Elapsed_seconds,Throughput_msg_sec,Status
+5,Sequential,5,0.015006,333.2,PASSED
+5,Concurrent,5,0.085821,58.26,PASSED
+10,Sequential,10,0.04256,234.96,PASSED
+10,Concurrent,10,0.166511,60.06,PASSED
+20,Sequential,20,0.07178,278.63,PASSED
+20,Concurrent,20,0.181253,110.34,PASSED
+50,Sequential,50,0.159248,313.98,PASSED
+50,Concurrent,50,0.401354,124.58,PASSED

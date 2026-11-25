@@ -1,0 +1,85 @@
+
+=== DriveCrypt Algorithm Comparison ===
+Iterations per algorithm: 10000
+
+AES-256-GCM
+Average encrypt + decrypt latency: 0.0056 ms/message
+Throughput: 179234.60 messages/second
+Process CPU utilization estimate: 112.02%
+Memory before: 22.22 MB
+Memory after: 22.23 MB
+
+ChaCha20-Poly1305
+Average encrypt + decrypt latency: 0.0062 ms/message
+Throughput: 162417.82 messages/second
+Process CPU utilization estimate: 101.51%
+Memory before: 22.29 MB
+Memory after: 22.29 MB
+
+=== DriveCrypt Algorithm Comparison ===
+Iterations per algorithm: 10000
+
+AES-256-GCM
+Average encrypt + decrypt latency: 0.0054 ms/message
+Throughput: 186284.26 messages/second
+Process CPU utilization estimate: 87.32%
+Memory before: 22.38 MB
+Memory after: 22.39 MB
+
+ChaCha20-Poly1305
+Average encrypt + decrypt latency: 0.0057 ms/message
+Throughput: 175715.73 messages/second
+Process CPU utilization estimate: 82.37%
+Memory before: 22.45 MB
+Memory after: 22.45 MB
+
+=== DriveCrypt Algorithm Comparison ===
+Iterations per algorithm: 10000
+
+AES-256-GCM
+Average encrypt + decrypt latency: 0.0055 ms/message
+Throughput: 182102.59 messages/second
+Process CPU utilization estimate: 113.81%
+Memory before: 22.48 MB
+Memory after: 22.48 MB
+
+ChaCha20-Poly1305
+Average encrypt + decrypt latency: 0.0056 ms/message
+Throughput: 178233.10 messages/second
+Process CPU utilization estimate: 83.55%
+Memory before: 22.55 MB
+Memory after: 22.56 MB
+
+=== DriveCrypt Algorithm Comparison ===
+Iterations per algorithm: 10000
+
+AES-256-GCM
+Average encrypt + decrypt latency: 0.0058 ms/message
+Throughput: 171135.29 messages/second
+Process CPU utilization estimate: 53.48%
+Memory before: 22.42 MB
+Memory after: 22.42 MB
+
+ChaCha20-Poly1305
+Average encrypt + decrypt latency: 0.0057 ms/message
+Throughput: 176707.48 messages/second
+Process CPU utilization estimate: 110.44%
+Memory before: 22.48 MB
+Memory after: 22.48 MB
+
+=== DriveCrypt Algorithm Comparison ===
+Iterations per algorithm: 10000
+
+AES-256-GCM
+Average encrypt + decrypt latency: 0.0056 ms/message
+Throughput: 179700.33 messages/second
+Process CPU utilization estimate: 112.31%
+Memory before: 22.17 MB
+Memory after: 22.17 MB
+
+ChaCha20-Poly1305
+Average encrypt + decrypt latency: 0.0057 ms/message
+Throughput: 175934.61 messages/second
+Process CPU utilization estimate: 109.96%
+Memory before: 22.23 MB
+Memory after: 22.25 MB
