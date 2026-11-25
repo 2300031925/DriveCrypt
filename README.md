@@ -169,12 +169,6 @@ These values are from one recorded local simulation run. They are machine- and r
 
 The recorded run showed sequential processing faster than threaded processing for the tested synthetic workload. This is an observation about this implementation and workload, not a general conclusion about concurrency.
 
-
-## start command
-
-To start the process use command prompt and enter command:-
-python -m streamlit run dashboard/dashboard_app.py
-
 ## Limitations and security notes
 
 - Synthetic data and simulated attacks only.
