@@ -143,6 +143,10 @@ python security_strategy_comparison.py
 
 The scripts generate CSV results in the project root. The dashboard reads these files when available.
 
+## Project deployment URL
+
+https://drivecrypt-rqozp2bgbhr3avd3vrirht.streamlit.app/
+
 ## Dashboard sections
 
 1. Vehicle communication simulation
